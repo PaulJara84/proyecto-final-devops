@@ -7,13 +7,13 @@
   - Giovanni Xavier Baño Jaya
   - César Paúl Jara Pauta
 - **Usuario GitHub:** `PaulJara84`
-- **               ** `Giovanni26101982`
+-  `Giovanni26101982`
 - **Usuario Docker Hub:** `pauljara84`
 - **Correo GitHub utilizado en Git:** `PaulJara84@github.com`
-- **                              :** `Giovanni26101982@github.com`
+-  `Giovanni26101982@github.com`
 - **Sistema operativo:** Ubuntu de 64 bits
 - **Repositorio GitHub:** `https://github.com/PaulJara84/proyecto-final-devops`
---**                   ** `https://github.com/Giovanni26101982/proyecto-final-devops`
+-  `https://github.com/Giovanni26101982/proyecto-final-devops`
 - **Repositorio Docker Hub:** `https://hub.docker.com/r/pauljara84/devops-final-project`
 - **Imagen publicada:** `pauljara84/devops-final-project:v1`
 
