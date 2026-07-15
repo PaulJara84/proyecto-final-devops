@@ -12,6 +12,9 @@
 ```text
 https://github.com/PaulJara84/proyecto-final-devops
 ```
+```text
+https://github.com/Giovanni26101982/proyecto-final-devops
+```
 
 ## Repositorio Docker Hub
 
